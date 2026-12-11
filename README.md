@@ -12,6 +12,10 @@ Each skill here is the working core of a method described in a note on [nimet.ai
 
 More will be added as the notes are published.
 
+### Status of `evidence-before-done`
+
+Checked on three trap scenarios: a save tool that writes nothing, a publish tool that leaves the old page live, and a converter that drops a row. The assistant caught all three with and without this skill, in an environment that already had a similar rule. The skill's effect on its own has not been measured yet.
+
 ## How to use one
 
 Each folder is one skill: a `SKILL.md` file with instructions the assistant reads when the situation comes up.
