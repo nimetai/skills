@@ -9,6 +9,8 @@ Each skill here is the working core of a method described in a note on [nimet.ai
 | Skill | What it does |
 |---|---|
 | [evidence-before-done](evidence-before-done/SKILL.md) | Stops the assistant from saying "done" before it has checked the result and shown you what it saw. |
+| [approval-tiers](approval-tiers/SKILL.md) | Sorts every planned change into three tiers and asks for approval in the form each tier requires, before the first step. |
+| [break-the-recommendation](break-the-recommendation/SKILL.md) | Makes the assistant write the strongest counter-argument under its own recommendation, and binds it to the result. |
 
 More will be added as the notes are published.
 
@@ -22,7 +24,7 @@ Each folder is one skill: a `SKILL.md` file with instructions the assistant read
 
 Add the folder to the assistant you use, following its own documentation for skills. With Claude Code, a personal skill lives at `~/.claude/skills/<skill-name>/SKILL.md`.
 
-Then work as usual. The skill applies itself when its trigger appears; for `evidence-before-done`, that is any moment the assistant is about to say that something is finished.
+Then work as usual. Each skill applies itself when its trigger appears: `evidence-before-done` when the assistant is about to say something is finished, `approval-tiers` before it changes anything outside the conversation, `break-the-recommendation` when it is about to recommend something.
 
 ## What these are, and are not
 
@@ -31,5 +33,7 @@ These are test versions: one file, self-contained, free to use and change. They 
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+`approval-tiers` and `break-the-recommendation` are original.
 
 `evidence-before-done` is adapted from the `verification-before-completion` skill in [obra/superpowers](https://github.com/obra/superpowers), also MIT; its copyright notice is kept in the license file.
