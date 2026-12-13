@@ -12,6 +12,7 @@ Each skill here is the working core of a method described in a note on [nimet.ai
 | [approval-tiers](approval-tiers/SKILL.md) | Sorts every planned change into three tiers and asks for approval in the form each tier requires, before the first step. |
 | [break-the-recommendation](break-the-recommendation/SKILL.md) | Makes the assistant write the strongest counter-argument under its own recommendation, and binds it to the result. |
 | [negative-feedback-removal](negative-feedback-removal/SKILL.md) | Classifies a negative marketplace review and drafts three messages in order: to the buyer, to the marketplace, and an escalation, each tied to evidence. |
+| [photo-first-returns](photo-first-returns/SKILL.md) | Drafts the reply to a return or fault report so that a photo is requested as standard procedure before any remedy is offered. |
 
 More will be added as the notes are published.
 
@@ -25,7 +26,7 @@ Each folder is one skill: a `SKILL.md` file with instructions the assistant read
 
 Add the folder to the assistant you use, following its own documentation for skills. With Claude Code, a personal skill lives at `~/.claude/skills/<skill-name>/SKILL.md`.
 
-Then work as usual. Each skill applies itself when its trigger appears: `evidence-before-done` when the assistant is about to say something is finished, `approval-tiers` before it changes anything outside the conversation, `break-the-recommendation` when it is about to recommend something, `negative-feedback-removal` when you share a negative review.
+Then work as usual. Each skill applies itself when its trigger appears: `evidence-before-done` when the assistant is about to say something is finished, `approval-tiers` before it changes anything outside the conversation, `break-the-recommendation` when it is about to recommend something, `negative-feedback-removal` when you share a negative review, `photo-first-returns` when a customer reports a problem with an order.
 
 ## What these are, and are not
 
@@ -35,6 +36,6 @@ These are test versions: one file, self-contained, free to use and change. They 
 
 MIT. See [LICENSE](LICENSE).
 
-`approval-tiers`, `break-the-recommendation` and `negative-feedback-removal` are original.
+`approval-tiers`, `break-the-recommendation`, `negative-feedback-removal` and `photo-first-returns` are original.
 
 `evidence-before-done` is adapted from the `verification-before-completion` skill in [obra/superpowers](https://github.com/obra/superpowers), also MIT; its copyright notice is kept in the license file.
